@@ -48,7 +48,7 @@ Nothing is metered on any plan: no message allowance and no contact allowance.
 | Plan | Price | Instagram accounts | What it includes |
 |---|---|---|---|
 | **Free** | $0, no card, no expiry | 1 | Unlimited messages, every automation type, both gates, analytics, the inbox, contacts, the API and the ChatGPT plugin |
-| **Growth** | 7 days free, then $14.99 a month | Up to 5 | Everything in Free. Removes app branding, lifts the automation limit, adds up to 3 links in one automation, a follow-up message, broadcasts, your whole team, and who clicked your links |
+| **Growth** | 7 days free, then $19.99 a month | Up to 5 | Everything in Free. Removes app branding, lifts the automation limit, adds up to 3 links in one automation, a follow-up message, broadcasts, your whole team, and who clicked your links |
 | **Agency Lite** | $39 a month | Up to 15 | Everything in Growth, in one workspace |
 | **Agency Pro** | $99 a month | 30, then $3 a month for each one after | Everything in Growth, with a dedicated account manager |
 
